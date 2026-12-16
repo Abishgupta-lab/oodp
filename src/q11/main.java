@@ -1,0 +1,30 @@
+
+package q11;
+
+interface Readable {
+    void read();
+}
+
+interface Writable {
+    void write();
+}
+
+class Book implements Readable, Writable {
+
+    public void read() {
+        System.out.println("Reading a book.");
+    }
+
+    public void write() {
+        System.out.println("Writing in a book.");
+    }
+}
+
+public class main {
+    public static void main(String[] args) {
+        Book b = new Book();
+
+        b.read();
+        b.write();
+    }
+}
